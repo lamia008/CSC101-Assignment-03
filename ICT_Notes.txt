@@ -1,0 +1,5 @@
+Cybersecurity: The practice of protecting computer systems, networks, and data from unauthorized access, theft, damage, or disruption.
+
+Databases: Organized collections of structured or unstructured data managed by software so information can be stored, queried, updated, and retrieved reliably.
+
+Hashing: A one-way mathematical process that transforms input data of any size into a fixed-length string (a hash) to verify integrity, index records quickly, or store sensitive values like passwords safely.
