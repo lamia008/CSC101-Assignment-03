@@ -1,5 +1,8 @@
 Cybersecurity: The practice of protecting computer systems, networks, and data from unauthorized access, theft, damage, or disruption.
+- Example: Two-factor authentication (2FA) texting a one-time code to your phone when you log into your bank app.
 
 Databases: Organized collections of structured or unstructured data managed by software so information can be stored, queried, updated, and retrieved reliably.
+- Example: A music streaming app storing playlists, song metadata, and your listening history so everything loads fast and stays synced across devices.
 
 Hashing: A one-way mathematical process that transforms input data of any size into a fixed-length string (a hash) to verify integrity, index records quickly, or store sensitive values like passwords safely.
+- Example: Websites storing a scrambled hash of your password instead of the actual text, so even if the server is breached, your real password stays hidden.
